@@ -1,0 +1,20 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Installed dependencies and generated output
+node_modules/
+dist/
+dist-ssr/
+/Server/generated/prisma/
+
+# Local logs and database backups
+*.log
+*.dump
+*.backup
+
+# Academic submission files
+*.mp4
+*.pptx
+/Client/clinicalQuery/*.docx

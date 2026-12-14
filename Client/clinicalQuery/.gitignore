@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+
+
+# Academic submission files
+*.mp4
+*.pptx
+
+# Operating system files
+.DS_Store
+Thumbs.db
